@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+    rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+
+   <!-- ✅ AOS Animation CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+</head>
+
+
+
+
+<!-- Font Awesome 6 (for arrow icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<body>
+        <header class="header" >
+          
+            <div class="d-md-block d-lg-block d-xl-none x-xxl-none">
+              <div class="d-flex justify-content-between px-lg-4 px-md-4 px-3 align-items-center  nav-div">
+                <img src="./image/logo (16).png" class="logo-1">
+                <img src="./image/icon/dots.png" alt="" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions" class="py-2 pt-3 iconDot">
+               </div>
+             
+        
+        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel" class="bg-info">
+          <div class="offcanvas-header">
+            <img src="image/logo (16).png" class="logo-1 ">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+        
+            <ul class="list-unstyled">
+                <li class="mt-3">Home</li>
+                <li class="mt-3">Traffic</li>
+                <li class="mt-3">Tour Packages</li>
+                <li class="mt-3">Temple Packages</li>
+                <li class="mt-3">Happy Customer</li>
+                <li class="mt-3">Travel Info</li>
+            </ul>
+          </div>
+        </div>
+            </div>
+
+
+
+            <div class="d-none d-md-none d-lg-none d-xl-block d-xxl-block">
+              <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+                <div class="container">
+                  <!-- Logo on the left -->
+                  <a class="navbar-brand" href="#">
+                    <img src="image/logo (16).png" class="nav-logo" alt="Logo">
+                  </a>
+            
+                  <!-- Toggle button for mobile view -->
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                    aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+            
+                  <!-- Menu items on the right -->
+                  <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+                    <ul class="navbar-nav gap-2 ">
+                      <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                      <li class="nav-item"><a class="nav-link active" href="#">About</a></li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                          Tariff
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Another action</a></li>
+                          <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                          Tour Packages
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Another action</a></li>
+                          <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                          Temple Packages
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Another action</a></li>
+                          <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                          Happy Customer
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Another action</a></li>
+                          <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                      </li>
+                      <li class="nav-item"><a class="nav-link active" href="#">Travel Info</a></li>
+                      <li class="nav-item"><a class="nav-link active" href="#">Contact</a></li>
+                      <!-- <button type="button" class="btn btn-dark rounded-pill mx-4 BookBtn">Book Local Expert</button> -->
+                      <a class="text-decoration-none btn-sm rounded-pill p-1 fw-bold BookExp mx-3" href="#" role="button">Book Local Expert</a>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            
+
+        </header>
+        <hr/>
+
+       
+        <div class="container-fluid px-3 px-lg-5">
+          <div class="mt-5 pt-4">
+              <nav aria-label="breadcrumb" style="--bs-breadcrumb-divider: '>';">
+                  <ol class="breadcrumb">
+                      <li class="breadcrumb-item">
+                          <a href="#" class="text-secondary text-decoration-none">Home</a>
+                      </li>
+                      <li class="breadcrumb-item active text-dark fw-bold" aria-current="page">Packages</li>
+                  </ol>
+              </nav>
+          </div>
+      </div>
+      
+          
+        <!-- ----------------------------------------End of Header section----------------------------------------- -->
+        <main class="main-bg">  
+            <section class="box-section block-banner-tourlist" >
+                <div class="container">
+                    <div class="text-center  main-body  ">
+                        <h2 class=" fw-bolder main-heading ">Taxi Coimbatore - Popular Tour Packages</h2>
+                        <p class="text-wrap text-secondary main-text  ">
+                            Taxi Coimbatore in Coimbatore is a pioneer in tours and travels industry with the expertise to
+                            deliver the best in class car hire and Package Tours services. Ever since its commencement Taxi
+                            Coimbatore in Coimbatore had turned out to be one of the most innovative Car Rental Service
+                            providers in and around Coimbatore.</p>
+                    </div>
+                </div>
+            </section>      
+        </main>
+        <!-- ----------------------------------------------------------------end of main section -->
+      <section class="section1 container ">
+            <div class="row sec1Parent mx-auto  justify-content-lg-center pt-5 ">
+                <div class=" col-12 col-md-6 col-lg-6 "  data-aos="fade-up-left">
+                    <h4 class=" fw-bolder ">Our Tour 
+                        Packages</h4>
+                    <p class="text-secondary">List of All Tour Packages</p>
+                </div>
+                
+                    <div class=" col-12 col-md-6  col-lg-6    text-md-end text-lg-end  " data-aos="fade-down-right">
+                        <button type="button" class="btn btn-dark rounded-pill  btn-sm ">View More  
+                          <i class="bi bi-arrow-right"></i>
+
+                        
+                        </button>
+                       
+
+                    </div>
+               
+            </div>
+
+        </section>
+  <!-- ------------------------------------------------End of Section1--------------------------- -->
+  <section class="container  ">
+    <ul class="cards      mx-auto row" data-aos="flip-down">
+       <li class="cards_item pt-4 col-md-6 col-lg-4 ">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="./image/packages/ONEDAY.jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+            
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end px-2  py-1  rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none"
+               href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  
+               <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              One Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- ----------End of card1--------------------------------------------------------------------------------- -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="image/two.jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end px-2 py-1 rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Two Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- --------card2 end ----------------------- -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0">     
+          <div class="card_image"><img src="image/three.jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end px-2 py-1  rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" fw-bold  custom-link text-decoration-none fw-bold " href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Three Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <!--  -->
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- ---------------------Three----------------------- -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0">
+          <div class="card_image"><img src="image/four.jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+            
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end px-2 py-1 rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Four Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- ------------four------------------------------ -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="image/five.jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end px-2 py-1 rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none  fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Five Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- end of card 5 -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4 ">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="image/six.jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end px-2 py-1  rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold " href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Six Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- six -->
+
+
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="./image/packages/seven (1).jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end py-1 px-2 rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Seven Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+         
+        </div>
+      </li>
+
+      <!-- -sevem----------------------------------------------------------------------- -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="image/card/eight (1).jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end py-1 px-2  rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Eight Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+      <!-- -------------end of card 8--------- -->
+      <li class="cards_item pt-3 col-md-6 col-lg-4">
+        <div class="card shadow rounded-4 overflow-hidden border-0" >
+          <div class="card_image">
+            <img src="image/card/eight (1).jpg">
+            <a class="btn btn-light top-rated-btn position-absolute top-0 start-0 m-3 px-3 py-1 rounded-pill fw-semibold btn-sm" href="#" role="button">
+              Top Rated
+            </a>
+        </div>
+        <div class="cardBody">
+          <div class="card_content">
+            <div class="text-end py-1 px-2 rounded-pill "> 
+            
+              <a class="btn btn-light BottomRated rounded-pill btn-sm shadow text-decoration-none" href="https://www.google.com/search?hl=en-IN&gl=in&q=Coimbatore+Taxi+services,+13a,+Airport+Rd,+SITRA,+Alagu+Nagar,+Civil+Aerodrome+Post,+Coimbatore,+Tamil+Nadu+641014&ludocid=15298719714762074929&lsig=AB86z5W1TgoVRGkJ_k9eH4dFtbgN#lrd=0x3ba8f68d163038a3:0xd44ff88644a8ab31,1" role="button">  <i class="bi bi-star-fill text-warning"></i>  4.6 (181 reviews)</a>
+      </div>
+           <div class="p-2">
+            <a class=" custom-link text-decoration-none fw-bold" href="https://www.taxicoimbatore.com/five-day-tour-packages">
+              Nine Day Tour Packages
+            </a>
+            
+            <p class="card_text text-secondary">Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden, Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+           </div>
+           <div class="d-flex justify-content-between px-3 mb-3">
+            <div class="days">
+              <i class="bi bi-clock-fill me-1 text-secondary"></i>
+              <span class="text-secondary ">1 days</span>
+            </div>
+            <div>
+              <i class="bi bi-person-fill me-1 text-secondary guest"></i>
+              <span class="text-secondary guest">4–10 guests</span>
+            </div>
+          </div>
+      
+          <!-- Price and Book Now -->
+          <div class="d-flex justify-content-between align-items-center px-3 py-2">
+            <div class="price">₹4525.00
+              <span class="text-secondary">/Per Package</span>
+              
+            </div>
+            
+             <div class="text-center w-50">
+              <a class="Book rounded-pill text-decoration-none p-lg-1 px-lg-2 px-sm-3 p-md-2 py-md-1 px-md-2" href="./Cars/index.html" role="button">Book Now</a>
+             </div>
+          </div>
+          </div>
+         </div>
+        </div>
+      </li>
+
+      
+
+
+<!-- -------------------------------end of card 10------------------------------------------------------- -->
+
+
+
+    </ul>
+  </section>
+
+ 
+  <!-- -------------------section2------------------------- -->
+
+  <section class="section3 ">
+    
+    <section class="cta-section mx-auto mt-5 py-5 ">
+      <div class="container">
+        <!-- Heading -->
+        <div>
+          <div class=" sec3Heading ">
+            <h4 class="fw-bold text__yellow ">
+              Top Tour Packages & Places
+            </h4>
+            <p class="text-secondary">Quality as judged by customers. Book at the ideal price!</p>
+          </div>
+        </div>
+
+        <!-- Owl Carousel Row -->
+        <div>
+          <!-- Clockwise Carousel -->
+          <div>
+            <div class="owl-carousel owl-theme clockwise-carousel  ">
+              <div class="item  ">
+                <div class="card" style="border-radius: 20px;">
+                  <img src="./image/illustration/1528712539_falls-bg (2).jpg" class="card-img-top" alt="..." style="border-radius: 20px;">
+                  <div class="card-body">
+                    
+                    <!-- Top right badge -->
+                    <div class="text-end cardButton   rounded-pill"> 
+                      <button type="button" class="btn btn-light btn-sm BottomRated   rounded-pill shadow">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        5 Car Available
+                      </button>
+                    </div>   
+                    
+                    <!-- Package title -->
+                    <p>
+                      <a href="#" class="text-decoration-none cominbatore_txt fw-bold">
+                        Coimbatore - Black Thunder Water Theme Park -Coimbatore
+                      </a>
+                    </p>
+                    
+                    <!-- Details row -->
+                    <div class="row">
+                      <div class="col-6">
+                        <p class="card-text text-secondary">
+                          <i class="bi bi-geo-alt-fill text-secondary"></i> 1 Day Packages
+                        </p>
+                      </div>
+                      <div class="col-6 text-end px-3">
+                        <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                        <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                        <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                        <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                        <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                      </div>
+                    </div>
+                    
+                    <!-- Price and button -->
+                    <div class="row align-items-center pt-3 mt-auto">
+                      <div class="col-5 col-md-5 col-lg-5 col-sm-6">
+                        <p class="card-text mb-2 mb-sm-0">
+                          ₹8080.00 <span class="text-secondary">/ Per Package</span>
+                        </p>
+                      </div>
+                      <div class="col-7  col-md-7 col-sm-6  col-lg-7 text-sm-end">
+                        <a class="PackageBtn text-decoration-none rounded-pill btn-sm p-2" 
+                           href="./TaxiLocator/TaxiList.html" role="button">
+                          View Packages
+                        </a>
+                      </div>
+                    </div>
+              
+                  </div>
+                </div>
+              </div>
+              
+                <!-- -----------------card item1---------------------------------------- -->
+                <div class="item ">
+                  <div class="card" style="border-radius: 20px;">
+                    <img src="./image/card/7 (3).jpg" class="card-img-top" alt="..." style="border-radius: 20px;">
+                    <div class="card-body">
+                      
+                      <!-- Top right badge -->
+                      <div class="text-end cardButton   rounded-pill"> 
+                        <button type="button" class="btn btn-light btn-sm BottomRated   rounded-pill shadow">
+                          <i class="bi bi-star-fill text-warning"></i>
+                          5 Car Available
+                        </button>
+                      </div>   
+                      
+                      <!-- Package title -->
+                      <p>
+                        <a href="#" class="text-decoration-none cominbatore_txt fw-bold">
+                          Coimbatore -Palani -Coimbatore
+                        </a>
+                      </p>
+                      
+                      <!-- Details row -->
+                      <div class="row">
+                        <div class="col-6">
+                          <p class="card-text text-secondary">
+                            <i class="bi bi-geo-alt-fill text-secondary"></i> 1 Day Packages
+                          </p>
+                        </div>
+                        <div class="col-6 text-end px-3">
+                          <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                          <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                          <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                          <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                          <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                        </div>
+                      </div>
+                      
+                      <!-- Price and button -->
+                      <div class="row align-items-center pt-3 mt-auto">
+                        <div class="col-5 col-md-5 col-lg-5 col-sm-6">
+                          <p class="card-text mb-2 mb-sm-0">
+                            ₹6020.00 <span class="text-secondary">/ Per Package</span>
+                          </p>
+                        </div>
+                        <div class="col-7  col-md-7 col-sm-6  col-lg-7 text-sm-end">
+                          <a class="PackageBtn text-decoration-none rounded-pill btn-sm p-2" 
+                             href="./TaxiLocator/TaxiList.html" role="button">
+                            View Packages
+                          </a>
+                        </div>
+                      </div>
+                
+                    </div>
+                  </div>
+                </div>
+                      <!-- ---------card item2---------------------------------------------------------------- -->
+                      <div class="item ">
+                        <div class="card" style="border-radius: 20px;">
+                          <img src="./image/card/9 (9).jpg" class="card-img-top" alt="..." style="border-radius: 20px;">
+                          <div class="card-body">
+                            
+                            <!-- Top right badge -->
+                            <div class="text-end cardButton rounded-pill"> 
+                              <button type="button" class="btn btn-light  btn-sm BottomRated rounded-pill shadow">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                5 Car Available
+                              </button>
+                            </div>   
+                            
+                            <!-- Package title -->
+                            <p>
+                              <a href="#" class="text-decoration-none cominbatore_txt fw-bold">
+                                Coimbatore - Parambikulam -Topslip - Coimbatore
+                              </a>
+                            </p>
+                            
+                            <!-- Details row -->
+                            <div class="row">
+                              <div class="col-6">
+                                <p class="card-text text-secondary">
+                                  <i class="bi bi-geo-alt-fill text-secondary"></i> 1 Day Packages
+                                </p>
+                              </div>
+                              <div class="col-6 text-end px-3">
+                                <i class="bi bi-star-fill star-sec3 text-dark"></i>
+                                <i class="bi bi-star-fill star-sec3 text-dark"></i>
+                                <i class="bi bi-star-fill star-sec3 text-dark"></i>
+                                <i class="bi bi-star-fill star-sec3 text-dark"></i>
+                                <i class="bi bi-star-fill star-sec3 text-dark"></i>
+                              </div>
+                            </div>
+                            
+                            <!-- Price and button -->
+                            <div class="row align-items-center pt-3 mt-auto">
+                              <div class="col-5 col-md-5 col-lg-5 col-sm-6">
+                                <p class="card-text mb-2 mb-sm-0">
+                                  ₹6950.00 <span class="text-secondary">/ Per Package</span>
+                                </p>
+                              </div>
+                              <div class="col-7  col-md-7 col-sm-6  col-lg-7 text-sm-end">
+                                <a class="PackageBtn text-decoration-none rounded-pill btn-sm p-2" 
+                                   href="./TaxiLocator/TaxiList.html" role="button">
+                                  View Packages
+                                </a>
+                              </div>
+                            </div>
+                      
+                          </div>
+                        </div>
+                      </div>
+                        <!-- card item3 -->
+                        <div class="item  ">
+                          <div class="card" style="border-radius: 20px;">
+                            <img src="./image/1528709787_Botanical-Garden (2).jpg" class="card-img-top" alt="..." style="border-radius: 20px;">
+                            <div class="card-body">
+                              
+                              <!-- Top right badge -->
+                              <div class="text-end cardButton rounded-pill"> 
+                                <button type="button" class="btn btn-light btn-sm   BottomRated rounded-pill shadow">
+                                  <i class="bi bi-star-fill text-warning"></i>
+                                  5 Car Available
+                                </button>
+                              </div>   
+                              
+                              <!-- Package title -->
+                              <p>
+                                <a href="#" class="text-decoration-none cominbatore_txt fw-bold">
+                                  Coimbatore - Ooty - Coimbatore
+                                </a>
+                              </p>
+                              
+                              <!-- Details row -->
+                              <div class="row">
+                                <div class="col-6">
+                                  <p class="card-text text-secondary">
+                                    <i class="bi bi-geo-alt-fill text-secondary"></i> 1 Day Packages
+                                  </p>
+                                </div>
+                                <div class="col-6 text-end px-3">
+                                  <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                                  <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                                  <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                                  <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                                  <i class="bi bi-star-fill  star-sec3 text-dark"></i>
+                                </div>
+                              </div>
+                              
+                              <!-- Price and button -->
+                              <div class="row align-items-center pt-3 mt-auto">
+                                <div class="col-5 col-md-5 col-lg-5 col-sm-6">
+                                  <p class="card-text mb-2 mb-sm-0">
+                                    ₹7600.00 <span class="text-secondary">/ Per Package</span>
+                                  </p>
+                                </div>
+                                <div class="col-7  col-md-7 col-sm-6  col-lg-7 text-sm-end">
+                                  <a class="PackageBtn text-decoration-none rounded-pill btn-sm p-2" 
+                                     href="./TaxiLocator/TaxiList.html" role="button">
+                                    View Packages
+                                  </a>
+                                </div>
+                              </div>
+                        
+                            </div>
+                          </div>
+                        </div>
+                     
+                        
+
+                          
+              </div>
+              <!-- Additional Items -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+ </section>
+
+
+
+ <!-- ------------------------------------------------End of section3------------------------------------------------------------ -->
+ <section class="section4">
+  <section class="cta-section py-5 ">
+    <div class="container">
+      <!-- Heading -->
+       <div class="row">
+        <div class="col-12">
+          <h4 class="fw-bold  text__yellow">
+            Our Luxury Cars
+          </h4>
+          <p class="text-secondary">The world's leading car brands
+          </p>
+        </div>
+      </div>
+
+      <!-- Owl Carousel Row -->
+      <!-- <div class="row"> -->
+        <!-- Clockwise Carousel -->
+        <div>
+        <div class="container">
+          <div class="owl-carousel owl-theme clockwise-carousel">
+            <div class="item"  >
+              <div class="card" >
+                <img src="image/8 (3).jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <div class="CarRating text-end ">
+                    <button type="button" class="btn btn-light rounded-pill  shadow">
+                      <i class="bi bi-star-fill"></i>
+                       Mini Van
+                    </button>
+                  </div>
+                  <h6>TRAVELLER 12 SEATER</h6>
+                  <hr>
+                  <div class="row">
+                      <div class="col-6">
+                          <p>25,100 miles</p>
+                          <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                          <p>Automatic</p>
+                          <p>12+1 seats</p>
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="item ">
+              <div class="card">
+                <img src="image/9.jpg" class="card-img-top" alt="...">
+               
+                <div class="card-body">
+                  <div class="CarRating text-end ">
+                    <button type="button" class="btn btn-light rounded-pill shadow ">
+                      <i class="bi bi-star-fill"></i>Mini Van
+                    </button>
+                  </div>
+                  <h6>TRAVELLER 12 SEATER</h6>
+                  <hr>
+                  <div class="row">
+                      <div class="col-6">
+                          <p>25,100 miles</p>
+                          <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                          <p>Automatic</p>
+                          <p>12+1 seats</p>
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item ">
+              <div class="card">
+                <img src="image/11 (1).jpg" class="card-img-top" alt="...">
+                
+                <div class="card-body">
+                  <div class="CarRating text-end ">
+                    <button type="button" class="btn btn-light rounded-pill shadow">
+                      <i class="bi bi-star-fill"></i>Mini Van</button>
+                  </div>
+                  <h6>TRAVELLER 12 SEATER</h6>
+                  <hr>
+                  <div class="row">
+                      <div class="col-6">
+                          <p>25,100 miles</p>
+                          <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                          <p>Automatic</p>
+                          <p>12+1 seats</p>
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card">
+                <img src="image/12 (1).jpg" class="card-img-top" alt="...">
+                
+                <div class="card-body">
+                  <div class="CarRating text-end ">
+                    <button type="button" class="btn btn-light rounded-pill shadow">
+                      <i class="bi bi-star-fill"></i>Mini Van</button>
+                  </div>
+                  <h6>TRAVELLER 12 SEATER</h6>
+                  <hr>
+                  <div class="row">
+                      <div class="col-6">
+                          <p>25,100 miles</p>
+                          <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                          <p>Automatic</p>
+                          <p>12+1 seats</p>
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="card ">
+                <img src="image/8 (3).jpg" class="card-img-top" alt="...">
+                
+                <div class="card-body">
+                  <div class="CarRating text-end ">
+                    <button type="button" class="btn btn-light rounded-pill shadow">
+                      <i class="bi bi-star-fill"></i>Mini Van</button>
+                  </div>
+                  <h6>TRAVELLER 12 SEATER</h6>
+                  <hr>
+                  <div class="row">
+                      <div class="col-6">
+                          <p>25,100 miles</p>
+                          <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                          <p>Automatic</p>
+                          <p>12+1 seats</p>
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+       </div>
+      </div>
+    </div>
+  </section>
+ </section> 
+  <!-- -------------------------------------------Section 5--------------------------------------- -->
+ 
+
+
+<!-- ---------------------- -->
+
+<section class="section5 ">
+  <div class="container">
+    <div class="row  justify-content-center pt-5  py-5 align-items-center">
+
+      <!-- Image Group -->
+      <div class="col-lg-6 col-md-8 pb-5  pt-5 box-image-sky">
+        <div class="row  ">
+          <div class="col-6 col-md-6 col-xl-6">
+            <img src="./image/sky.png" alt="Sky 1" class="img-fluid sky1">
+            <img src="./image/sky2.png" alt="Sky 2" class="img-fluid  mt-2 sky2">
+          </div>
+          <div class="col-6 col-md-6 col-xl-6  ">
+            <img src="./image/skyIMG.png" alt="Sky 3" class=" sky3 img-fluid   align-items-center"   >
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Content -->
+      <div class="col-lg-6 col-md-8 pb-5 ">
+        <div class="p-3 p-md-4 ">
+          <button type="button" class="btn btn-light rounded-pill shadow mb-3">Take You Skyward</button>
+          <h5 class="fs-5 fw-semibold text-start">Your Premier Destination for Unmatched Flight Experiences</h5>
+          <p class="mt-3 text-start">Experience stress-free travel planning with our website where you can easily book
+            flights, check in, and make changes to your itinerary with just a few clicks.</p>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+<!-- -------------------------------------------------------------------------------------------- -->
+
+
+<!-- ------------------------------------------------------ -->
+<footer class="footer footer-type-6 pt-5 py-5">
+  <div class="container p-4">
+    <img src="./image/logo-w.png" alt="" class="logo_Taxi">
+   
+    <div class="row justify-content-center mx-auto  ">
+      <div class="col-md-3 col-lg-3">
+        <p class="text-light pt-4 TaxiPara">Taxi Coimbatore in Coimbatore is a pioneer in tours and travels industry
+          with the
+          expertise to deliver the best in class car hire and Package Tours services.</p>
+        <p class="text-secondary TaxiPara">Karpagam Complex, Chinniyampalayam, Coimbatore - 641062</p>
+        <p class="text-secondary TaxiPara"> +91-99432 43438</p>
+        <p class="text-secondary TaxiPara">info@taxicoimbatore.com</p>
+      </div>
+
+      <div class="col-md-3 col-lg-3">
+        <p class="text-light">Company</p>
+        <div>
+          <ul class="list-unstyled">
+            <li class="textCompany mt-4"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">About Us</a></li>
+            <li class="textCompany mt-4"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Happy Customer</a></li>
+            <li class="textCompany mt-4"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Travel Info</a></li>
+            <li class="textCompany mt-4"> <a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Contact</a></li>
+            <li class=" mt-2 "><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary mt-2 pt-2">Become Export</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- -----------------------end of company section------------------------- -->
+
+      <div class="col-md-3 col-lg-3">
+        <p class="text-light">Tariff</p>
+        <div>
+          <ul class="list-unstyled">
+            <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Local Trip ( Hour Basis )</a></li>
+            <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Out Station Trip ( Day Basis ) </a></li>
+            <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Out Station Trip ( KM Basis )
+              </a></li>
+            <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">One Way Dropping (Out Station Fixed)</a></li>
+            <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">One Way Dropping (Local Fixed)</a></li>
+            <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">One Way Dropping (KM Basis )</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- -----------end of link section---------------- -->
+      <div class="col-md-3 col-lg-3">
+        <p class="text-light">Others Links
+        </p>
+        <div>
+          <ul class="list-unstyled">
+            <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Hotel Booking</a> </li>
+            <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Ticket Booking</a></li>
+            <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Cancellation</a></li>
+            <li class="OtherTxt mt-3"> <a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Enquiry</a></li>
+            <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Privacy Policy</a></li>
+            <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Terms and conditions</a></li>
+            <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                class="text-decoration-none text-secondary">Refund Policy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+    <!--------------------------------end of link section -------------------------------------------  -->
+    <section class="tableFooter container py-5  mx-auto ">
+      <div class="row text-center text-lg-start ">
+    
+        <!-- Help Section -->
+        <div class="col-12 col-md-6 col-lg-4 p-0 m-0">
+          <div class="border rounded-3 p-3 h-100 d-flex align-items-start ">
+            <img src="./image/help.svg" alt="Help Icon" class="me-3" >
+            <div>
+              <p class="text-light fw-bold mb-1">Need help? Call us</p>
+              <p class="text-light mb-0">+91-99432 43438</p>
+            </div>
+          </div>
+        </div>
+    
+        <!-- Join Section -->
+        <div class="col-12 col-md-6 col-lg-4 p-0 m-0">
+          <div class="border rounded-3 p-3 h-100 d-flex align-items-start ">
+            <img src="./image/join.svg" alt="Join Icon" class="me-3" >
+            <div>
+              <p class="text-light fw-bold mb-1">Join Taxi Coimbatore!</p>
+              <p class="text-light mb-0">Become a partner or driver today.</p>
+            </div>
+          </div>
+        </div>
+    
+        <!-- Message Section -->
+        <div class="col-12 col-md-12 col-lg-4 p-0 m-0">
+          <div class="border rounded-3 p-3 h-100 d-flex align-items-start ">
+            <img src="./image/msg.svg" alt="Message Icon" class="me-3" >
+            <div>
+              <p class="text-light fw-bold mb-1  sendMsg">Send us a message</p>
+              <p class="text-light mb-0 contactdetail">Contact our agents about your booking, and we'll reply as soon as possible.</p>
+            </div>
+          </div>
+        </div>
+    
+      </div>
+    </section>
+    
+    
+  
+    <div class="d-flex flex-column flex-lg-row justify-content-between align-items-center mt-4 border-top pt-3">
+      <p class="text-secondary mb-2 mb-lg-0">© 2025 Taxi Coimbatore. All rights reserved.</p>
+      <div>
+        <a href="#" class="text-secondary me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-secondary me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-secondary"><i class="bi bi-youtube"></i></a>
+      </div>
+    </div>
+</div>
+
+
+
+</footer>
+
+
+   
+   
+     
+
+
+
+
+
+
+<!-- ----------------------------------------- -->
+
+
+
+    
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="js/owl.js"></script>
+    <!-- AOS Animation JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<script src="./js/script2.js"></script>
+
+<!-- Bootstrap 5 JS Bundle (includes Popper) -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

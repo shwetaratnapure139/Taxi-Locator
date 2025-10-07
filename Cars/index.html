@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="d-md-block d-lg-block d-xl-none x-xxl-none">
+      <div class="d-flex justify-content-around align-items-center  nav-div">
+        <img src="./images/logo (19).png" class="logo-1">
+        <img src="./images/icon/dots.png" alt="" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions" class=" bg-warning">
+      </div>
+
+
+      <div class="offcanvas offcanvas-start w-75" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+        aria-labelledby="offcanvasWithBothOptionsLabel" class="bg-info">
+        <div class="offcanvas-header">
+          <img src="./images/logo (19).png" class="logo-1">
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body ">
+          <ul class="list-unstyled">
+            <li class="mt-3">Home</li>
+            <li class="mt-3">Traffic</li>
+            <li class="mt-3">Tour Packages</li>
+            <li class="mt-3">Temple Packages</li>
+            <li class="mt-3">Happy Customer</li>
+            <li class="mt-3">Travel Info</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="d-none d-md-none d-lg-none d-xl-block d-xxl-block">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+        <div class="container-fluid">
+          <!-- Logo on the left -->
+          <a class="navbar-brand" href="#">
+            <img src="../image/logo (16).png" class="nav-logo" alt="Logo">
+          </a>
+
+          <!-- Toggle button for mobile view -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Menu items on the right -->
+          <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="#">About</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                  Tariff
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                  Tour Packages
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                  Temple Packages
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                  Happy Customer
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link active" href="#">Travel Info</a></li>
+              <li class="nav-item"><a class="nav-link active" href="#">Contact</a></li>
+              <button type="button" class="btn btn-dark rounded-pill mx-4 BookBtn">Book Local Expert</button>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+
+  </header>
+  <hr />
+  <!-- ---------------- -->
+  <div class="container-fluid">
+
+    <div class="mt-5 pt-3 px-lg-3">
+      <nav style="--bs-breadcrumb-divider:'>';">
+        <ol class="breadcrumb ">
+          <li class="breadcrumb-item text-secondary "><a href="#" class="text-secondary text-decoration-none">Home</a>
+          </li>
+          <li class="breadcrumb-item text-secondary ">Packages</li>
+          <li class="breadcrumb-item active text-dark " aria-current="page">One Day Tour Packages</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ----------------------------------------End of Header section----------------------------------------- -->
+  <main class="main-bg">
+    <section class="box-section block-banner-tourlist">
+      <div class="container">
+        <div class="text-center  main-body ">
+          <h2 class=" fw-bolder pt-5 headMain">Taxi Coimbatore - One Day Tour Packages</h2>
+          <p class="text-wrap text-main text-secondary">
+            Ooty Centenary Rose Garden, Boat House, Children Park, Government Museum, Dodabeta Peak, Botanical Garden,
+            Coonoor Sims Park, Wax Museum , Ketti Valley View.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ----------------------End of main section-------------------------------------------------- -->
+  <section class="section2 py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Restaurant Card Start -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12">
+          <div class="card " style="border-radius: 20px;">
+            <img src="./images/illustration/14 (1).jpg" class="card-img-top" style="border-radius: 20px; ">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light btn-sm BottomRated rounded-pill shadow h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+
+              <p><a href="#" class="link-dark text-decoration-none " style="font-size: 14px; ">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary"><i class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages
+                  </p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Repeat above col block for more cards -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/illustration/7 (2).jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+
+              </div>
+              <p class=" LinkTxt"><a href="#" class="text-decoration-none  LinkTxt text-dark"
+                  style="font-size: 14px;">Coimbatore - Munnar - Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary"><i class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages
+                  </p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--  ---------------End of Card1---------------------------------->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12   ">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/illustration/9 (3).jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary"><i class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages
+                  </p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- End of card2 -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12   ">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/1528709787_Botanical-Garden (1).jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary" style="font-size: 14px;"><i
+                      class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages</p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end of card3  -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12   ">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/illustration/Hogennakal.jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary"><i class="bi bi-geo-alt-fill text-secondary"
+                      style="font-size: 14px;"></i>1 Day Packages</p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end of card 4 -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12   ">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/illustration/8 (7).jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary" style="font-size: 14px;"><i
+                      class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages</p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--End of card 5  -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12   ">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/Kodaikanal.jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 ">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary"><i class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages
+                  </p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end of card6  -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12 ">
+          <div class="card " style="border-radius: 20px;">
+            <img src="./images/3 (6).jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary" style="font-size: 14px;"><i
+                      class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages</p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--end of card 7  -->
+        <div class="col-md-6 col-lg-4 col-xl-3 col-12">
+          <div class="card" style="border-radius: 20px;">
+            <img src="./images/13 (3).jpg" class="card-img-top" style="border-radius: 20px;">
+
+            <div class="card-body">
+              <div class="text-end cardButton rounded-pill ">
+                <button type="button" class="btn btn-light BottomRated rounded-pill shadow btn-sm h-25 w-75">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  5 Car Avaliable</button>
+              </div>
+              <p><a href="#" class="link-dark text-decoration-none" style="font-size: 14px;">Coimbatore - Munnar -
+                  Thekkady - Kumarakom - Cochin - Coimbatore</a></p>
+              <div class="row ">
+                <div class=" col-6">
+                  <p class="card-text text-secondary"><i class="bi bi-geo-alt-fill text-secondary"></i>1 Day Packages
+                  </p>
+                </div>
+                <div class="col-6">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <div class="pt-3  row ">
+                <div class="col-5">
+                  <p class="card-text">₹8080.00 <span class="text-secondary">/ Per Package</span></p>
+                </div>
+                <div class="col-7 text-end  ">
+
+                  <a class=" PackageBtn text-decoration-none  rounded-pill  btn-sm p-2" href="../TaxiLocator/TaxiList.html" role="button">View
+                    Packages</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ---------------------------------------------------End of section1 -->
+  <section class="section3 ">
+
+    <section class="cta-section pt-5 ">
+      <div>
+        <!-- Heading -->
+        <h3 class="px-5 mx-4 fw-bold">Our Luxury Cars</h3>
+        <p class="px-5 mx-4 text-secondary">The world's leading car brands</p>
+
+
+        <!-- Owl Carousel Row -->
+        <div class="container">
+          <!-- Clockwise Carousel -->
+          <div>
+            <div class="owl-carousel owl-theme clockwise-carousel">
+              <div class="item">
+                <div class="card">
+                  <img src="./images/car/whiteCar.jpg" class="card-img-top" alt="...">
+
+                  <div class="card-body">
+                    <div class="text-end mb-2">
+                      <button type="button" class="btn btn-light RateCard1 rounded-pill shadow-sm btn-sm ">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        9 Car Available
+                      </button>
+                    </div>
+                    <h6>TRAVELLER 12 SEATER</h6>
+                    <hr>
+                    <div class="row">
+                      <div class="col-6">
+                        <p>25,100 miles</p>
+                        <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                        <p>Automatic</p>
+                        <p>12+1 seats</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ------------------item1 End--------------------------------------- -->
+              <div class="item">
+                <div class="card">
+                  <img src="./images/car/whiteCar.jpg" class="card-img-top" alt="...">
+
+                  <div class="card-body">
+                    <div class="text-end mb-2">
+                      <button type="button" class="btn btn-light RateCard1 rounded-pill shadow-sm btn-sm ">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        9 Car Available
+                      </button>
+                    </div>
+                    <h6>TRAVELLER 12 SEATER</h6>
+                    <hr>
+                    <div class="row">
+                      <div class="col-6">
+                        <p>25,100 miles</p>
+                        <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                        <p>Automatic</p>
+                        <p>12+1 seats</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- ----------------------item2 end---------------------------------- -->
+              <div class="item ">
+                <div class="card">
+                  <img src="./images/car/whiteCar.jpg" class="card-img-top" alt="...">
+
+                  <div class="card-body">
+                    <div class="text-end mb-2">
+                      <button type="button" class="btn btn-light RateCard1 rounded-pill shadow-sm btn-sm ">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        9 Car Available
+                      </button>
+                    </div>
+                    <h6>TRAVELLER 12 SEATER</h6>
+                    <hr>
+                    <div class="row">
+                      <div class="col-6">
+                        <p>25,100 miles</p>
+                        <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                        <p>Automatic</p>
+                        <p>12+1 seats</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- -----------------------item3 end-------------------------------------------------- -->
+              <div class="item ">
+                <div class="card">
+                  <img src="./images/car/whiteCar.jpg" class="card-img-top" alt="...">
+
+                  <div class="card-body">
+                    <div class="text-end mb-2">
+                      <button type="button" class="btn btn-light RateCard1 rounded-pill shadow-sm btn-sm ">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        9 Car Available
+                      </button>
+                    </div>
+                    <h6>TRAVELLER 12 SEATER</h6>
+                    <hr>
+                    <div class="row">
+                      <div class="col-6">
+                        <p>25,100 miles</p>
+                        <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                        <p>Automatic</p>
+                        <p>12+1 seats</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!--  -->
+              <div class="item">
+                <div class="card">
+                  <img src="./images/car/whiteCar.jpg" class="card-img-top" alt="...">
+
+                  <div class="card-body">
+                    <div class="text-end mb-2">
+                      <button type="button" class="btn btn-light RateCard1 rounded-pill shadow-sm btn-sm ">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        9 Car Available
+                      </button>
+                    </div>
+                    <h6>TRAVELLER 12 SEATER</h6>
+                    <hr>
+                    <div class="row">
+                      <div class="col-6">
+                        <p>25,100 miles</p>
+                        <p>Disel</p>
+                      </div>
+                      <div class="col-6">
+                        <p>Automatic</p>
+                        <p>12+1 seats</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Additional Items -->
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+  </section>
+  <!-- ----------------------End of section3--------------------------------------- -->
+
+  <section class="section4 pt-5 py-5">
+    <div class="container">
+      <div class="row  justify-content-center">
+
+        <!-- Image Group -->
+        <div class="col-lg-6 col-md-8">
+          <div class="row g-3 ">
+            <div class="col-6">
+              <img src="./images/illustration/sky (1).png" alt="Sky 1" class="img-fluid rounded">
+              <img src="./images/illustration/sky2 (1).png" alt="Sky 2" class="img-fluid rounded mt-2">
+            </div>
+            <div class="col-6">
+              <img src="./images/illustration/sky3 (1).png" alt="Sky 3" class="img-fluid  rounded skyImg3 align-items-center">
+            </div>
+          </div>
+        </div>
+
+        <!-- Text Content -->
+        <div class="col-lg-6">
+          <div class="p-3 p-md-4">
+            <button type="button" class="btn btn-light rounded-pill shadow mb-3">Take You Skyward</button>
+            <h5 class="fs-5 fw-semibold text-start">Your Premier Destination for Unmatched Flight Experiences</h5>
+            <p class="mt-3 text-start">Experience stress-free travel planning with our website where you can easily book
+              flights, check in, and make changes to your itinerary with just a few clicks.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ---------------------------End of section4------------------------- -->
+  <footer class="footer footer-type-6 pt-5 py-5">
+    <div class="container p-4">
+      <img src="./images/logo-w (3).png" alt="" class="logo_Taxi">
+     
+      <div class="row justify-content-center ">
+        <div class="col-md-3 col-lg-3">
+          <p class="text-light pt-4 TaxiPara">Taxi Coimbatore in Coimbatore is a pioneer in tours and travels industry
+            with the
+            expertise to deliver the best in class car hire and Package Tours services.</p>
+          <p class="text-secondary TaxiPara">Karpagam Complex, Chinniyampalayam, Coimbatore - 641062</p>
+          <p class="text-secondary TaxiPara"> +91-99432 43438</p>
+          <p class="text-secondary TaxiPara">info@taxicoimbatore.com</p>
+        </div>
+  
+        <div class="col-md-3 col-lg-3">
+          <p class="text-light">Company</p>
+          <div>
+            <ul class="list-unstyled">
+              <li class="textCompany mt-4"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">About Us</a></li>
+              <li class="textCompany mt-4"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Happy Customer</a></li>
+              <li class="textCompany mt-4"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Travel Info</a></li>
+              <li class="textCompany mt-4"> <a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Contact</a></li>
+              <li class=" mt-2 "><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary mt-2 pt-2">Become Export</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- -----------------------end of company section------------------------- -->
+
+        <div class="col-md-3 col-lg-3">
+          <p class="text-light">Tariff</p>
+          <div>
+            <ul class="list-unstyled">
+              <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Local Trip ( Hour Basis )</a></li>
+              <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Out Station Trip ( Day Basis ) </a></li>
+              <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Out Station Trip ( KM Basis )
+                </a></li>
+              <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">One Way Dropping (Out Station Fixed)</a></li>
+              <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">One Way Dropping (Local Fixed)</a></li>
+              <li class="textHead mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">One Way Dropping (KM Basis )</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- -----------end of link section---------------- -->
+        <div class="col-md-3 col-lg-3">
+          <p class="text-light">Others Links
+          </p>
+          <div>
+            <ul class="list-unstyled">
+              <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Hotel Booking</a> </li>
+              <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Ticket Booking</a></li>
+              <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Cancellation</a></li>
+              <li class="OtherTxt mt-3"> <a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Enquiry</a></li>
+              <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Privacy Policy</a></li>
+              <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Terms and conditions</a></li>
+              <li class="OtherTxt mt-3"><a href="http://" target="_blank" rel="noopener noreferrer"
+                  class="text-decoration-none text-secondary">Refund Policy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+      <!--------------------------------end of link section -------------------------------------------  -->
+      <section class="tableFooter container py-5">
+        <div class="row text-center text-lg-start">
+          
+          <!-- Help Section -->
+          <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start mb-4">
+            <img src="./images/help (2).svg" alt="Help Icon" class="me-3 mb-2 help" style="width: 40px; height: auto;">
+            <div>
+              <p class="text-light fw-bold mb-1">Need help? Call us</p>
+              <p class="text-light mb-0">+91-99432 43438</p>
+            </div>
+          </div>
+       
+      
+          <!-- Join Section -->
+          <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start mb-4">
+            <img src="./images/join (2).svg" alt="Join Icon" class="me-3 mb-2 join" style="width: 40px; height: auto;">
+            <div>
+              <p class="text-light fw-bold mb-1">Join Taxi Coimbatore!</p>
+              <p class="text-light mb-0">Become a partner or driver today.</p> <!-- Optional: Add context -->
+            </div>
+          </div>
+         
+      
+          <!-- Message Section -->
+          <div class="col-12 col-md-12 col-lg-4 d-flex align-items-start mb-4">
+            <img src="./images/msg (2).svg" alt="Message Icon" class="me-3 mb-2 msg" style="width: 40px; height: auto;">
+            <div>
+              <h5 class="text-light fw-bold mb-1">Send us a message</h5>
+              <p class="text-light mb-0 contactdetail">Contact our agents about your booking, and we'll reply as soon as possible.</p>
+            </div>
+          </div>
+         
+      
+        </div>
+      </section>
+      
+    
+<div class="mt-5">
+  <div class="row justify-content-lg-between ">
+    <div class="col-md-6 col-lg-6">
+    
+      <p class="text-secondary  copyright">© 2025 Taxi Coimbatore. All rights reserved.</p>
+    </div>
+     <div class="col-md-6 col-lg-6 align-items-center">
+      <i class="bi bi-instagram icon1"></i>
+      <i class="bi bi-facebook icon1"></i>
+      <i class="bi bi-youtube  icon1"></i>
+     </div>
+    
+  
+  
+    
+  </div>
+</div>
+
+
+
+
+  </footer>
+
+
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/script/script.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <script src="js/owl.js"></script>
+</body>
+
+</html>

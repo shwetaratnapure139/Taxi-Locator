@@ -1,0 +1,272 @@
+
+*{margin: 0; padding: 0; box-sizing: border-box;}
+html,body{
+    width: 100%;
+    overflow-x: hidden;
+}
+.a{
+  text-decoration: none;
+}
+.header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    /* height: 200px */
+background-color: white;
+ } 
+ .logo-1{
+    width: 80px;
+    margin-top: 10px;
+ }
+  
+ .nav-div{
+    gap: 100px;
+ }
+ .nav-logo{
+ width: 70px;
+ }
+ /*  */
+ .breadcrumb,.breadcrumb-item {
+    font-size: 14px;
+    line-height: 26px;
+   
+ }
+  
+
+/* **************************************** */
+.main-bg{
+  background-image: url(../image/main.jpg);
+  background-position: center center;
+  background-size: cover;
+  width: 100%;
+  height: 400px;
+  background-repeat: no-repeat;
+ 
+}
+.headMain{
+    line-height: 80px;
+}
+.text-main{
+    font-size: 14px;
+}
+.BookBtn{
+   height: 30px;
+   width: 100px;
+   
+}
+
+/* ********************************************************************************************************* */
+
+h3{font-size: 14px;}
+
+.MainSectionLeft { border: 1px solid #e4e6e8;border-radius: 20px;}
+
+.CardContentDiv{border: 1px solid #e4e6e8; }
+.card-img{
+    border-radius: 20px;
+}
+
+
+
+.MainDivCard{border: 1px solid #e4e6e8 !important; border-radius: 30px;}
+
+.carListingDiv .mainDivRight  .card-body{border: 1px solid #e4e6e8 !important; border-top-right-radius: 20px; border-top-left-radius: 30px;}
+
+.carListingDiv .mainDivRight .card-body .card-title{font-size: 14px;}
+
+
+.card-img{
+    width: 80px ;
+    height: 80px;
+}
+.reviewBtn{
+    margin-top: -60px;
+}  
+.natureImg{
+    border-radius: 20px;
+    width: 80px;
+    height: 80px;
+}
+.rateTaxi{
+    font-size: 14px;
+}
+.cominbatoreB{
+    font-size: 14px ;
+    
+}
+.TOYOTA{
+    color: black;
+    font-weight: bold;
+}
+.TOYOTA:hover{
+    color: #F09814;
+}
+
+.carPrice{
+    font-size: 14px;
+}
+/* _**************************************************** */
+.Tarrif{
+    font-size: 14px;
+}
+.Tarrifbtn{
+    color: black;
+    font-weight: bold;
+}
+.Tarrifbtn:hover{
+    color: #F09814;
+}
+/* *************************************** */
+
+  
+ 
+  
+ 
+/* ************************************************************************************ */
+
+  
+.carousel-indicators button.thumbnail {
+  width: 100px;
+}
+.carousel-indicators button.thumbnail:not(.active) {
+  opacity: 0.7;
+}
+.carousel-indicators {
+  position: static;
+}
+@media screen and (min-width: 992px) {
+  .carousel {
+    max-width: 70%;
+    margin: 0 auto;
+  }
+}
+
+
+
+
+/*  */
+.logo-footer{
+  width: 100px;
+  padding: 5px;
+}
+.footer{
+  padding-top: 40px;
+  padding: 10px;
+}
+.Desc{
+  font-size: 14px;
+}
+.content-person{
+
+  border-bottom: 1px solid rgb(185, 179, 179);
+  border-radius: 20px;
+}
+
+.content-head{
+ border: 1px solid rgb(160, 147, 147);
+ border-radius: 20px;
+}
+.msg{
+  font-size: 14px;
+}
+.msgimg{
+  padding: 26px;
+}
+
+
+
+/* *********************** */
+.footer{
+  background-color: black;
+  
+}
+.footer.footer-type-6 {
+  padding-top: 40px;
+
+}
+
+.textHead,.textCompany,.OtherTxt{
+  font-size: 14px;
+}
+
+.logo_Taxi{
+  width: 120px;
+  height: 72px;
+}
+.TaxiPara{
+  font-size: 14px;
+}
+.msg{
+  width: 100px;
+}
+.help,.join,.msg{
+  width: 60px;
+  height: 60px;
+}
+.copyright{
+  font-size: 12px;
+}
+.icon1{
+  border: 1px solid white;
+  border-radius: 30px;
+  padding: 5px;
+  color: white;
+}
+.icon1:hover{
+  color: yellow;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+@media(min-width:768px){
+ .headMain{
+  line-height: 100px;
+
+ }
+
+
+
+
+
+
+   }
+
+
+
+
+   @media(min-width:992px){
+    .headMain{
+     line-height: 100px;
+   
+    }
+   .main-body{
+    padding-top: 80px;
+   }
+   
+   
+   
+   
+   
+      }
